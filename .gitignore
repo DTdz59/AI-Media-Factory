@@ -1,0 +1,21 @@
+# BẢO MẬT API KEYS QUAN TRỌNG
+.env
+.env.*
+
+# Thư mục môi trường ảo (quá nặng, không được đẩy lên Github)
+venv/
+.venv/
+env/
+
+# Thư mục chứa video đã xuất và rác
+outputs/
+*_upload_ready.json
+
+# Rác hệ thống sinh ra bởi Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Rác ổ cứng
+.DS_Store
+Thumbs.db
